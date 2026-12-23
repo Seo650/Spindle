@@ -1,0 +1,8 @@
+/* Spindle Info.plist strings (Korean) */
+"NSHumanReadableCopyright" = "저작권 © 2026 Seo650. MIT 라이선스.";
+"NSFileProviderDomainUsageDescription" = "Spindle은 선택한 옵시디언 폴더에 메모를 저장합니다.";
+"NSDocumentsFolderUsageDescription" = "Spindle은 선택한 옵시디언 폴더에 메모를 저장합니다.";
+"NSDesktopFolderUsageDescription" = "Spindle은 선택한 옵시디언 폴더에 메모를 저장합니다.";
+"NSDownloadsFolderUsageDescription" = "Spindle은 선택한 옵시디언 폴더에 메모를 저장합니다.";
+"NSRemovableVolumesUsageDescription" = "Spindle은 선택한 옵시디언 폴더에 메모를 저장합니다.";
+"NSNetworkVolumesUsageDescription" = "Spindle은 선택한 옵시디언 폴더에 메모를 저장합니다.";

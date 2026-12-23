@@ -1,0 +1,79 @@
+"mode.new" = "New Note";
+"mode.append" = "Append";
+"editor.placeholder" = "Write Markdown here";
+"append.choose" = "Note to append to";
+"append.hint" = "Added at the end of the note";
+"append.suffix" = "Added";
+"action.save" = "Save";
+"folder.choose" = "Choose Folder";
+"folder.search" = "Search or create folders";
+"folder.makeDefault" = "Make Default";
+"folder.firstRun" = "Choose the folder your notes go to. You can change it at any time.";
+"folder.noVault" = "No Obsidian vault found.";
+"folder.noMatch" = "No matching folder.";
+"folder.addVault" = "Add Vault in Settings";
+"favorite.add" = "Add to Favorites";
+"favorite.remove" = "Remove from Favorites";
+"menu.settings" = "Settings";
+"menu.quit" = "Quit Spindle";
+"status.saved" = "Saved";
+"error.empty" = "There is nothing to save.";
+"error.noRecent" = "No recent notes saved with Spindle yet.";
+"error.folderMissing" = "The folder “%@” no longer exists. Choose another one. Your text is kept.";
+"error.noteMissing" = "The note “%@” was moved or deleted. Your text is kept.";
+"error.permission" = "Spindle is not allowed to write to “%@”. Check System Settings > Privacy & Security > Files & Folders. Your text is kept.";
+"error.notUTF8" = "“%@” is not a UTF-8 text file, so nothing was added. Your text is kept.";
+"error.io" = "Could not save: %@. Your text is kept.";
+
+/* Settings window */
+"settings.title" = "Spindle Settings";
+
+/* General */
+"settings.section.general" = "General";
+"settings.openAtLogin" = "Open at login";
+"settings.loginNeedsApproval" = "Allow Spindle in System Settings › General › Login Items.";
+"settings.openLoginItems" = "Open Login Items";
+"settings.shortcut" = "Shortcut";
+"settings.shortcut.recording" = "Type shortcut…";
+"settings.shortcut.taken" = "That shortcut is already used by another app.";
+"settings.reset" = "Reset";
+
+/* Saving */
+"settings.section.saving" = "Saving";
+"settings.defaultFolder" = "Default folder";
+"settings.notChosen" = "Not chosen";
+"settings.choose" = "Choose…";
+"settings.addDate" = "Add a date property";
+"settings.addDate.explanation" = "New notes start with a date line, like date: 2026-12-23.";
+
+/* Favorites */
+"settings.section.favorites" = "Favorites";
+"settings.favorites.empty" = "No favorites yet.";
+"settings.addFolder" = "Add Folder…";
+"settings.favorite.up" = "Move up";
+"settings.favorite.down" = "Move down";
+"settings.favorite.remove" = "Remove from favorites";
+
+/* Vaults */
+"settings.section.vaults" = "Vaults";
+"settings.vaults.empty" = "No vaults found yet.";
+"settings.vault.remove" = "Remove vault";
+"settings.addVault" = "Add Vault…";
+
+/* About */
+"settings.section.about" = "About";
+"settings.version" = "Version %@";
+"settings.about.link" = "github.com/Seo650/Spindle";
+"settings.about.disclaimer" = "Spindle saves notes as plain Markdown files in the folders you choose. It is not affiliated with Obsidian.";
+
+/* Folder picker */
+"settings.picker.title" = "Choose a Folder";
+"settings.picker.search" = "Search folders";
+"settings.picker.loading" = "Loading folders…";
+"settings.picker.noFolders" = "No folders found. Add a vault first.";
+"settings.picker.noMatches" = "No matching folders.";
+"settings.picker.cancel" = "Cancel";
+"settings.picker.choose" = "Choose";
+"welcome.note" = "# How to use Spindle\n\nJust start typing: your note replaces this text.\n\n- **%@** or the pin in the menu bar: open and close\n- **⌘↩** save and close (press it now to keep this as a note)\n- **⇧⌘↩** add to your most recent note\n- **Esc** close; what you wrote stays here\n- **⌘O** change the folder, **⌘1–9** favorite folders\n- The first line becomes the file name\n\nSpindle opens when you log in. To turn that off, press **⌘,**";
+"folder.create" = "Create “%@”";
+"obsidian.open" = "Open Obsidian";

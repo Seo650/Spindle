@@ -1,0 +1,8 @@
+/* Spindle Info.plist strings (ja) */
+"NSHumanReadableCopyright" = "Copyright © 2026 Seo650. MIT License.";
+"NSFileProviderDomainUsageDescription" = "選んだObsidianのフォルダにメモを保存するために使用します。";
+"NSDocumentsFolderUsageDescription" = "選んだObsidianのフォルダにメモを保存するために使用します。";
+"NSDesktopFolderUsageDescription" = "選んだObsidianのフォルダにメモを保存するために使用します。";
+"NSDownloadsFolderUsageDescription" = "選んだObsidianのフォルダにメモを保存するために使用します。";
+"NSRemovableVolumesUsageDescription" = "選んだObsidianのフォルダにメモを保存するために使用します。";
+"NSNetworkVolumesUsageDescription" = "選んだObsidianのフォルダにメモを保存するために使用します。";

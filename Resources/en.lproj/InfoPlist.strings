@@ -1,0 +1,8 @@
+/* Spindle Info.plist strings (English) */
+"NSHumanReadableCopyright" = "Copyright © 2026 Seo650. MIT License.";
+"NSFileProviderDomainUsageDescription" = "Spindle saves your notes to the Obsidian folder you choose.";
+"NSDocumentsFolderUsageDescription" = "Spindle saves your notes to the Obsidian folder you choose.";
+"NSDesktopFolderUsageDescription" = "Spindle saves your notes to the Obsidian folder you choose.";
+"NSDownloadsFolderUsageDescription" = "Spindle saves your notes to the Obsidian folder you choose.";
+"NSRemovableVolumesUsageDescription" = "Spindle saves your notes to the Obsidian folder you choose.";
+"NSNetworkVolumesUsageDescription" = "Spindle saves your notes to the Obsidian folder you choose.";

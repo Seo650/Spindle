@@ -1,0 +1,79 @@
+"mode.new" = "새 메모";
+"mode.append" = "이어 쓰기";
+"editor.placeholder" = "여기에 마크다운으로 적으세요";
+"append.choose" = "이어 쓸 메모";
+"append.hint" = "메모 맨 끝에 덧붙입니다";
+"append.suffix" = "내용추가";
+"action.save" = "저장";
+"folder.choose" = "폴더 고르기";
+"folder.search" = "폴더 검색 또는 새 폴더 이름";
+"folder.makeDefault" = "기본으로 지정";
+"folder.firstRun" = "메모를 저장할 기본 폴더를 고르세요. 나중에 바꿀 수 있습니다.";
+"folder.noVault" = "옵시디언 보관함을 찾지 못했습니다.";
+"folder.noMatch" = "맞는 폴더가 없습니다.";
+"folder.addVault" = "설정에서 보관함 추가";
+"favorite.add" = "즐겨찾기에 추가";
+"favorite.remove" = "즐겨찾기에서 빼기";
+"menu.settings" = "설정";
+"menu.quit" = "Spindle 종료";
+"status.saved" = "저장했습니다";
+"error.empty" = "저장할 내용이 없습니다.";
+"error.noRecent" = "Spindle로 저장한 최근 메모가 아직 없습니다.";
+"error.folderMissing" = "「%@」 폴더가 없습니다. 다른 폴더를 고르세요. 쓰던 글은 그대로 있습니다.";
+"error.noteMissing" = "「%@」 메모가 옮겨졌거나 지워졌습니다. 쓰던 글은 그대로 있습니다.";
+"error.permission" = "「%@」에 저장할 권한이 없습니다. 시스템 설정 > 개인정보 보호 및 보안 > 파일 및 폴더를 확인하세요. 쓰던 글은 그대로 있습니다.";
+"error.notUTF8" = "「%@」은(는) UTF-8 글이 아니라서 덧붙이지 않았습니다. 쓰던 글은 그대로 있습니다.";
+"error.io" = "저장하지 못했습니다: %@. 쓰던 글은 그대로 있습니다.";
+
+/* Settings window */
+"settings.title" = "Spindle 설정";
+
+/* General */
+"settings.section.general" = "일반";
+"settings.openAtLogin" = "로그인 시 열기";
+"settings.loginNeedsApproval" = "시스템 설정의 로그인 항목에서 Spindle을 허용해 주십시오.";
+"settings.openLoginItems" = "로그인 항목 열기";
+"settings.shortcut" = "단축키";
+"settings.shortcut.recording" = "단축키를 누르십시오";
+"settings.shortcut.taken" = "다른 앱이 이미 쓰는 단축키입니다.";
+"settings.reset" = "초기화";
+
+/* Saving */
+"settings.section.saving" = "저장";
+"settings.defaultFolder" = "기본 폴더";
+"settings.notChosen" = "고르지 않음";
+"settings.choose" = "고르기…";
+"settings.addDate" = "날짜 속성 추가";
+"settings.addDate.explanation" = "새 메모 맨 앞에 date: 2026-12-23 같은 날짜 줄을 넣습니다.";
+
+/* Favourites */
+"settings.section.favorites" = "즐겨찾기";
+"settings.favorites.empty" = "즐겨찾기가 없습니다.";
+"settings.addFolder" = "폴더 추가…";
+"settings.favorite.up" = "위로 옮기기";
+"settings.favorite.down" = "아래로 옮기기";
+"settings.favorite.remove" = "즐겨찾기에서 빼기";
+
+/* Vaults */
+"settings.section.vaults" = "보관함";
+"settings.vaults.empty" = "아직 찾은 보관함이 없습니다.";
+"settings.vault.remove" = "보관함 빼기";
+"settings.addVault" = "보관함 추가…";
+
+/* About */
+"settings.section.about" = "정보";
+"settings.version" = "버전 %@";
+"settings.about.link" = "github.com/Seo650/Spindle";
+"settings.about.disclaimer" = "Spindle은 고른 폴더에 마크다운 파일로 메모를 저장하며, Obsidian과 관계없는 별도 도구입니다.";
+
+/* Folder picker */
+"settings.picker.title" = "폴더 고르기";
+"settings.picker.search" = "폴더 검색";
+"settings.picker.loading" = "폴더를 읽는 중…";
+"settings.picker.noFolders" = "폴더가 없습니다. 먼저 보관함을 추가하십시오.";
+"settings.picker.noMatches" = "찾는 폴더가 없습니다.";
+"settings.picker.cancel" = "취소";
+"settings.picker.choose" = "고르기";
+"welcome.note" = "# Spindle 사용법\n\n바로 쓰기 시작하면 이 글은 지워집니다.\n\n- **%@** 또는 메뉴바의 압정: 열기와 닫기\n- **⌘↩** 저장하고 닫기 (지금 누르면 이 사용법이 메모로 남습니다)\n- **⇧⌘↩** 가장 최근 메모에 이어 쓰기\n- **Esc** 닫기. 쓰던 글은 그대로 남습니다\n- **⌘O** 폴더 바꾸기, **⌘1–9** 즐겨찾기 폴더\n- 첫 줄이 파일 이름이 됩니다\n\n맥에 로그인하면 Spindle도 함께 열립니다. 끄려면 **⌘,** 를 누르세요";
+"folder.create" = "「%@」 만들기";
+"obsidian.open" = "옵시디언 열기";

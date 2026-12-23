@@ -1,0 +1,8 @@
+/* Spindle Info.plist strings (zh-Hans) */
+"NSHumanReadableCopyright" = "Copyright © 2026 Seo650. MIT License.";
+"NSFileProviderDomainUsageDescription" = "Spindle 需要将笔记保存到您选择的 Obsidian 文件夹。";
+"NSDocumentsFolderUsageDescription" = "Spindle 需要将笔记保存到您选择的 Obsidian 文件夹。";
+"NSDesktopFolderUsageDescription" = "Spindle 需要将笔记保存到您选择的 Obsidian 文件夹。";
+"NSDownloadsFolderUsageDescription" = "Spindle 需要将笔记保存到您选择的 Obsidian 文件夹。";
+"NSRemovableVolumesUsageDescription" = "Spindle 需要将笔记保存到您选择的 Obsidian 文件夹。";
+"NSNetworkVolumesUsageDescription" = "Spindle 需要将笔记保存到您选择的 Obsidian 文件夹。";
